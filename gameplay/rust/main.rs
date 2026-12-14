@@ -70,8 +70,8 @@ use ailoy::{
 use anyhow::{Context as _, bail};
 use futures::StreamExt as _;
 use virtx::{
-    Client, Files as _, PortForwarder, Recipe, SandboxCreateArgs, SandboxExecArgs, SandboxJobEntry,
-    SandboxVolume,
+    Client, Files as _, PortForwarder, PortSide, Recipe, SandboxCreateArgs, SandboxExecArgs,
+    SandboxJobEntry, SandboxVolume,
 };
 
 /// The image the sandbox boots, built once on the virtx server and kept under this tag.
@@ -211,10 +211,10 @@ async fn main() -> anyhow::Result<()> {
             _ => {}
         }
     }
-    let viewer = PortForwarder::open(&client, &sandbox.info().ports[0])?;
+    let viewer = PortForwarder::open(&sandbox, VNC_PORT, PortSide::Sandbox, None).await?;
     println!(
         "OpenTTD is running. Watch it at vnc://{} (password: {password}).",
-        viewer.address()
+        viewer.local()
     );
 
     let mut date = game_date(&sandbox).await?;

@@ -163,8 +163,8 @@ async function main(goal) {
     else if ('stderr' in entry) console.log(entry.stderr)
     else if ('end' in entry) throw new Error(`OpenTTD did not start (exit ${entry.end.code})`)
   }
-  const viewer = PortForwarder.open(client, sandbox.ports[0].url)
-  console.log(`OpenTTD is running. Watch it at vnc://${viewer.address} (password: ${password}).`)
+  const viewer = await PortForwarder.open(sandbox, VNC_PORT)
+  console.log(`OpenTTD is running. Watch it at vnc://${viewer.local} (password: ${password}).`)
 
   let date = await gameDate(sandbox)
   const until = yearOf(date) + years

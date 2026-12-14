@@ -186,9 +186,9 @@ async def main(goal: str) -> None:
                 print(line)
             case SandboxJobEnd(code=code):
                 raise RuntimeError(f"OpenTTD did not start (exit {code})")
-    viewer = PortForwarder.open(client, sandbox.ports[0].url)
+    viewer = await PortForwarder.open(sandbox, VNC_PORT)
     print(
-        f"OpenTTD is running. Watch it at vnc://{viewer.address} (password: {password})."
+        f"OpenTTD is running. Watch it at vnc://{viewer.local} (password: {password})."
     )
 
     date = await game_date(sandbox)
