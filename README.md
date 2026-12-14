@@ -34,7 +34,7 @@
 
 <p align="center"><sub>These show what each example does, not the screen you see when you run it.</sub></p>
 
-Runnable agent examples built with [Ailoy](https://github.com/brekkylab/ailoy), each in Rust, Python and Node. Every agent works in its own [virtx](https://github.com/brekkylab/virtx) sandbox: the example builds the sandbox's image once, puts its skill and inputs on volumes, and copies the results back when the turn ends.
+Runnable agent examples built with [Ailoy](https://ailoy.co/), the open-source, model-agnostic agent SDK that gives every agent its own VM, each in Rust, Python and Node. Every agent works in its own [virtx](https://github.com/brekkylab/virtx) sandbox: the example builds the sandbox's image once, puts its skill and inputs on volumes, and copies the results back when the turn ends.
 
 These are advanced examples, and tutorials are in the Ailoy repository.
 [ailoy.co/use-cases](https://ailoy.co/use-cases/) shows these running.

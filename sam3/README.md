@@ -1,5 +1,7 @@
 # SAM3
 
+Built with [Ailoy](https://ailoy.co/), the open-source agent SDK that gives every agent its own VM.
+
 An agent segments images and videos with [SAM3](https://huggingface.co/facebook/sam3), run through ncnn on the guest's GPU (Vulkan). It can find objects from a text prompt, segment one object from points or a box, and track objects through a video.
 
 ## Requirements
