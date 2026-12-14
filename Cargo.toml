@@ -42,8 +42,8 @@ name = "tts"
 path = "tts/rust/main.rs"
 
 [dev-dependencies]
-ailoy = "0.3.3"
-virtx = "0.2.1"
+ailoy = "0.3.4"
+virtx = "0.3.0"
 anyhow = "1"
 dotenvy = "0.15"
 futures = "0.3"

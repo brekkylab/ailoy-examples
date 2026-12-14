@@ -1,6 +1,6 @@
 """Point every example at a published ailoy release.
 
-    python3 scripts/pin_ailoy.py 0.3.3
+    python3 scripts/pin_ailoy.py 0.3.4
 
 Rewrites the root `Cargo.toml` (the `ailoy` version, and drops `[patch.crates-io]`), each
 `*/python/pyproject.toml` (`ailoy-py>=VERSION,<NEXT_MINOR`, and drops its `[tool.uv.sources]` path) and each

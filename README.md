@@ -54,7 +54,7 @@ These are advanced examples, and tutorials are in the Ailoy repository.
 
 ## Before you run one
 
-**This repository.** Each example takes Ailoy 0.3.3 and virtx 0.2.1 from crates.io, PyPI and npm, so cloning this repository is all the setup:
+**This repository.** Each example takes Ailoy 0.3.4 and virtx 0.3.0 from crates.io, PyPI and npm, so cloning this repository is all the setup:
 
 ```sh
 git clone https://github.com/brekkylab/ailoy-examples
