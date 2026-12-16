@@ -1,5 +1,9 @@
 # Retail Bench
 
+Built with [Ailoy](https://ailoy.co/), the open-source agent SDK that gives every agent its own VM.
+
+How it works: [Store manager on ailoy.co](https://ailoy.co/use-cases/retail-bench/).
+
 Runs [RetailBench](https://github.com/linghuazhang01/RetailBench) against an agent. The agent manages a supermarket one day per turn, ordering stock and setting prices, for as long as the store survives.
 
 ## Requirements
